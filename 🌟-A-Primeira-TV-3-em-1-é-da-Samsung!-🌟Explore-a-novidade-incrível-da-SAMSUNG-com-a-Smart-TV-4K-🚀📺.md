@@ -14,7 +14,7 @@ Além disso, desfrute de conectividade via Bluetooth e Wi-Fi, assistente virtual
 
 🔗 https://divulgador.magalu.com/thLwAme6 🔒
 
-🚛 Frete grátis para diversas regiões.
+🚛 Frete grátis para diversas regiões. /
 🔍 Consulte o seu CEP para saber a disponibilidade.
 
 Precisando de ajuda? Estou à disposição! 😉
