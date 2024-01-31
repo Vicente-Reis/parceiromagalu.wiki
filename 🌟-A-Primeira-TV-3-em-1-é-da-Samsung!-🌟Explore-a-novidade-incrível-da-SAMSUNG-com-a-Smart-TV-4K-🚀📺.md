@@ -11,6 +11,7 @@ Apresentamos a Smart TV 65” UHD 4K LED Samsung 65CU7700, perfeita para reunir 
 Além disso, desfrute de conectividade via Bluetooth e Wi-Fi, assistente virtual Alexa, 3 entradas HDMI, 1 USB e muito mais detalhes no link abaixo!
 
 🛒 Confira esse lançamento aqui: 😊🛍🚀
+
 🔗 https://divulgador.magalu.com/thLwAme6 🔒
 
 🚛 Frete grátis para diversas regiões.
@@ -19,7 +20,9 @@ Além disso, desfrute de conectividade via Bluetooth e Wi-Fi, assistente virtual
 Precisando de ajuda? Estou à disposição! 😉
 
 MAGAZINE V R SHOP
+
 🛍️ Parceiro Magalu 🎁
+
 Divulgador: Vicente Reis
 
 🚐 Entregamos em todo o Brasil! 🛫
