@@ -22,5 +22,7 @@ Precisando de ajuda? Estou à disposição! 😉
 MAGAZINE V R SHOP
 
 🛍️ Parceiro Magalu 🎁
+
 Divulgador: Vicente Reis
+
 🚐 Entregamos em todo o Brasil! 🛫
