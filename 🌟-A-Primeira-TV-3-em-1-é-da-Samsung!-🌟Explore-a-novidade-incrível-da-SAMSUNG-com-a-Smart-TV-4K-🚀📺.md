@@ -22,24 +22,5 @@ Precisando de ajuda? Estou à disposição! 😉
 MAGAZINE V R SHOP
 
 🛍️ Parceiro Magalu 🎁
-
 Divulgador: Vicente Reis
-
 🚐 Entregamos em todo o Brasil! 🛫
-
-#Lançamento 
-#Samsung
-#TV3em1
-#SmartV
-#4K
-#ParceiroMagalu
-#MagazineVRShop
-#OfertasImperdíveis
-#DescontosArrasadores
-#CompreAgora
-#Economize
-#MelhoresOfertas
-#DescontosEspeciais
-#CorraParaComprar 
-#NãoPerca 
-#CompreComDesconto
